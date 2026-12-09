@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "name": "RK3568-Kernel",
+            "includePath": [
+                "/home/alientek/rk3568_linux_sdk/kernel/include",
+                "/home/alientek/rk3568_linux_sdk/kernel/arch/arm64/include",
+                "/home/alientek/rk3568_linux_sdk/kernel/arch/arm64/include/generated",
+                "/home/alientek/rk3568_linux_sdk/kernel/arch/arm64/include/uapi",
+                "/home/alientek/rk3568_linux_sdk/kernel/arch/arm64/include/generated/uapi",
+                "/home/alientek/rk3568_linux_sdk/kernel/include/uapi",
+                "/home/alientek/rk3568_linux_sdk/kernel/include/generated/uapi",
+                "${workspaceFolder}/**"
+            ],
+            "forcedInclude": [
+                "/home/alientek/rk3568_linux_sdk/kernel/include/linux/kconfig.h"
+            ],
+            "defines": [
+                "__KERNEL__",
+                "MODULE"
+            ],
+            "compilerPath": "/home/alientek/rk3568_linux_sdk/prebuilts/gcc/linux-x86/aarch64/gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu/bin/aarch64-linux-gnu-gcc",
+            "cStandard": "gnu11",
+            "intelliSenseMode": "linux-gcc-arm64"
+        }
+    ],
+    "version": 4
+}
